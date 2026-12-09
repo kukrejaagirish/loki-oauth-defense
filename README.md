@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/loki-logo.jpg" width="160" alt="L.O.K.I. Logo" /></p>
+
 # L.O.K.I. v1.0.0 — Autonomous OAuth Consent Phishing, Shadow AI & Rogue Token Hunter
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
