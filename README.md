@@ -4,6 +4,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](pyproject.toml)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20Stdlib-brightgreen.svg)](pyproject.toml)
 [![MCP JSON-RPC 2.0](https://img.shields.io/badge/MCP-JSON--RPC%202.0-purple.svg)](loki_oauth/mcp_server.py)
+[![Glama MCP Directory](https://img.shields.io/badge/Glama-MCP%20Directory-00b894.svg)](https://glama.ai/mcp/servers/kukrejaagirish/loki-oauth-defense)
 
 **L.O.K.I.** (Layered OAuth & Keyless Identity Inspector) is a zero-dependency Python cybersecurity platform and **JSON-RPC 2.0 MCP Security Server** built to hunt **illicit OAuth2 consent phishing grants**, **unsanctioned Shadow AI browser extensions & meeting notetakers**, and **dormant rogue refresh tokens** across Microsoft Entra ID, Google Workspace, and GitHub.
 
@@ -74,6 +75,8 @@ Exposed MCP tools:
 - `loki_audit_oauth_grants`
 - `loki_hunt_shadow_ai`
 - `loki_generate_revocation_playbook`
+
+Listed on Glama MCP Directory: [L.O.K.I. MCP Security Server](https://glama.ai/mcp/servers/kukrejaagirish/loki-oauth-defense)
 
 ---
 
