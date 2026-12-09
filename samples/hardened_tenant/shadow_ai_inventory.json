@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ext-1password-001",
+    "name": "1Password Enterprise",
+    "type": "browser_extension",
+    "provider": "chrome_enterprise",
+    "approved": true,
+    "permissions": ["storage", "activeTab"],
+    "last_used_days": 1,
+    "users_count": 120
+  },
+  {
+    "id": "ai-copilot-ent-002",
+    "name": "Microsoft 365 Copilot Enterprise",
+    "type": "ai_plugin",
+    "provider": "entra_id",
+    "approved": true,
+    "permissions": ["User.Read"],
+    "last_used_days": 1,
+    "users_count": 85
+  }
+]

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loki-oauth-defense"
+version = "1.0.0"
+description = "L.O.K.I. — Autonomous OAuth Consent Phishing, Shadow AI App & Rogue Token Hunter + MCP Security Server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Mr. Girish Ramesh Kukreja, Cybersecurity Researcher", email = "kukrejaagirish@gmail.com" }
+]
+dependencies = []
+
+[project.scripts]
+loki = "loki_oauth.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["loki_oauth*"]

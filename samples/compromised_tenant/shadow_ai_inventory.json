@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ext-ai-sidebar-991",
+    "name": "GPT-Sidebar-Copilot-Helper",
+    "type": "browser_extension",
+    "provider": "chrome_enterprise",
+    "approved": false,
+    "permissions": ["<all_urls>", "clipboardRead", "cookies"],
+    "last_used_days": 2,
+    "users_count": 34
+  },
+  {
+    "id": "bot-fireflies-442",
+    "name": "Fireflies-Auto-Notetaker",
+    "type": "ai_notetaker",
+    "provider": "google_workspace",
+    "approved": false,
+    "permissions": ["calendar.readonly", "meet.recordings"],
+    "last_used_days": 5,
+    "users_count": 19
+  },
+  {
+    "id": "tok-legacy-bi-110",
+    "name": "Legacy-Tableau-Connector",
+    "type": "oauth_token",
+    "provider": "entra_id",
+    "approved": true,
+    "permissions": ["User.Read"],
+    "last_used_days": 215,
+    "users_count": 3
+  }
+]

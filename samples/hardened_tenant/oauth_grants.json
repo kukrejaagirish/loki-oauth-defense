@@ -1,0 +1,24 @@
+[
+  {
+    "grant_id": "grant-ms-teams-001",
+    "app_id": "cc15fd57-2c6c-4117-a88c-83b1d56b4bbe",
+    "app_name": "Microsoft Teams",
+    "provider": "entra_id",
+    "publisher_verified": true,
+    "multi_tenant": false,
+    "principal": "all-users@contoso.com",
+    "scopes": ["User.Read", "openid", "profile"],
+    "redirect_uris": ["https://teams.microsoft.com/auth/callback"]
+  },
+  {
+    "grant_id": "grant-slack-002",
+    "app_id": "gh-app-slack-verified",
+    "app_name": "Slack Verified Enterprise",
+    "provider": "github",
+    "publisher_verified": true,
+    "multi_tenant": false,
+    "principal": "eng@contoso.com",
+    "scopes": ["read:user"],
+    "redirect_uris": ["https://slack.com/oauth/v2/callback"]
+  }
+]

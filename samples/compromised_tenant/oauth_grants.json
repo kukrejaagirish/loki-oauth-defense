@@ -1,0 +1,35 @@
+[
+  {
+    "grant_id": "grant-9f2a11c0",
+    "app_id": "e4b8a910-3321-4c9e-9b11-9012aabbccdd",
+    "app_name": "HR-DocuSign-Viewer-Pro",
+    "provider": "entra_id",
+    "publisher_verified": false,
+    "multi_tenant": true,
+    "principal": "finance.lead@contoso.com",
+    "scopes": ["Mail.ReadWrite", "Files.Read.All", "offline_access"],
+    "redirect_uris": ["https://a8f2-103-44-12.ngrok-free.app/oauth/callback"]
+  },
+  {
+    "grant_id": "grant-7c1b44e2",
+    "app_id": "88991234-abcd-4111-8899-001122334455",
+    "app_name": "OrgSync-Directory-Helper",
+    "provider": "entra_id",
+    "publisher_verified": false,
+    "multi_tenant": false,
+    "principal": "it.admin@contoso.com",
+    "scopes": ["RoleManagement.ReadWrite.Directory", "Directory.ReadWrite.All"],
+    "redirect_uris": ["http://localhost:8080/auth"]
+  },
+  {
+    "grant_id": "grant-gh-3019",
+    "app_id": "gh-app-99201",
+    "app_name": "AutoPR-CodeReviewer",
+    "provider": "github",
+    "publisher_verified": false,
+    "multi_tenant": true,
+    "principal": "devops@contoso.com",
+    "scopes": ["repo", "admin:org", "offline_access"],
+    "redirect_uris": ["https://auth-proxy.trycloudflare.com/gh/cb"]
+  }
+]
